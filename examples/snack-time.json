@@ -1,0 +1,15 @@
+{
+  "about": "He eats the name and falls asleep.",
+  "name": "Otto",
+  "story": [
+    {"do": "enter", "style": "drop", "at": "start"},
+    {"do": "write"},
+    {"do": "move", "to": "right", "style": "around"},
+    {"do": "face", "look": "cat", "seconds": 0.7, "fx": "sparkle"},
+    {"do": "eat"},
+    {"do": "say", "text": "BURP", "seconds": 0.8},
+    {"do": "move", "to": "center"},
+    {"do": "face", "look": "asleep", "seconds": 1.6, "fx": "zzz"},
+    {"do": "exit", "style": "speck"}
+  ]
+}

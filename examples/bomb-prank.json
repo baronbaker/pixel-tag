@@ -1,0 +1,16 @@
+{
+  "about": "Mischief. The name is already there; he turns into a bomb, blows it up and is not sorry.",
+  "name": "ZEKE",
+  "story": [
+    {"do": "title"},
+    {"do": "enter", "style": "dash", "at": "right"},
+    {"do": "face", "look": "suspicious", "seconds": 0.6, "fx": "question"},
+    {"do": "face", "look": "smug", "seconds": 0.6, "fx": "idea"},
+    {"do": "become", "prop": "bomb", "face": "evil", "seconds": 0.3},
+    {"do": "move", "to": "name", "style": "arc"},
+    {"do": "explode", "seconds": 1.0},
+    {"do": "enter", "style": "drop", "at": "center"},
+    {"do": "face", "look": "cool", "seconds": 1.0, "fx": "say:OOPS"},
+    {"do": "exit", "style": "dash"}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "about": "A soft one. A pencil writes the name, he falls for it, turns into a heart and paints it red.",
+  "name": "Mia",
+  "story": [
+    {"do": "enter", "style": "pop", "at": "start"},
+    {"do": "write", "with": "pencil", "seconds": 1.8},
+    {"do": "become", "prop": "dot"},
+    {"do": "move", "to": "right", "style": "around"},
+    {"do": "face", "look": "surprised", "seconds": 0.5, "fx": "exclaim"},
+    {"do": "face", "look": "love", "seconds": 1.0, "fx": "hearts"},
+    {"do": "become", "prop": "brush", "seconds": 0},
+    {"do": "paint", "color": "accent"},
+    {"do": "become", "prop": "heart", "face": "blush", "at": "right", "seconds": 1.4, "fx": "sparkle"},
+    {"do": "twirl"},
+    {"do": "exit", "style": "pop"}
+  ]
+}

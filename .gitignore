@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+out/
+*_preview.png
+strokes*.json
+.DS_Store

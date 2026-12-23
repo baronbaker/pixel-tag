@@ -1,0 +1,12 @@
+{
+  "about": "No name at all: a short looping reaction for a stream or a video corner.",
+  "outputs": ["webm", "gif", "transparent"],
+  "story": [
+    {"do": "enter", "style": "pop"},
+    {"do": "face", "look": "happy", "seconds": 0.5},
+    {"do": "become", "prop": "bell", "face": "joy", "seconds": 0.9, "fx": "chant:DING"},
+    {"do": "become", "prop": "dot"},
+    {"do": "face", "look": "wink", "seconds": 0.7, "fx": "confetti"},
+    {"do": "exit", "style": "speck"}
+  ]
+}
