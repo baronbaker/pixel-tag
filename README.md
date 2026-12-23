@@ -36,7 +36,7 @@ git clone https://github.com/baronbaker/pixel-tag
 cd pixel-tag
 ```
 
-**As a Claude skill:** zip this folder and add it where you manage your skills, or copy it into `~/.claude/skills/pixel-tag` for Claude Code. Then ask for something like *"make a pixel tag of my name where the dot turns into a ghost"*.
+**As a Claude skill:** [download pixel-tag.skill](https://github.com/baronbaker/pixel-tag/raw/main/pixel-tag.skill) and add it where you manage your skills. For Claude Code, clone this repo into `~/.claude/skills/pixel-tag` instead. Then ask for something like *"make a pixel tag of my name where the dot turns into a ghost"*.
 
 ## Tell your own story
 
